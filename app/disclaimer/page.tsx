@@ -39,8 +39,8 @@ export default function DisclaimerPage() {
       <LegalSection heading="Mutual fund investments">
         <p>
           <strong>
-            Mutual fund investments are subject to market risks. Read all
-            scheme-related documents carefully before investing.
+            Mutual Fund investments are subject to market risks, read all scheme
+            related documents carefully.
           </strong>
         </p>
         <p>

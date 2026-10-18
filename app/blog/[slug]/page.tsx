@@ -68,8 +68,8 @@ export default async function BlogPostPage({
           <div className="mt-14 border-t pt-8 text-xs text-muted-foreground">
             <p>
               This article is general information, not investment or tax advice.
-              Mutual fund investments are subject to market risks. Read all
-              scheme-related documents carefully before investing. TFB EduVest
+              Mutual Fund investments are subject to market risks, read all scheme
+              related documents carefully. TFB EduVest
               LLP · ARN-368678 ·{" "}
               <Link href="/disclaimer" className="underline underline-offset-4">
                 Full disclaimer

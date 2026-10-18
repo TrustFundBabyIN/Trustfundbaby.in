@@ -265,7 +265,7 @@ export function KwDisclaimer({ projections = true }: { projections?: boolean }) 
       )}
       <p>
         <strong className="font-medium text-foreground">
-          Mutual fund investments are subject to market risks, read all scheme related
+          Mutual Fund investments are subject to market risks, read all scheme related
           documents carefully.
         </strong>
       </p>

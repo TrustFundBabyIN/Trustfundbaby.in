@@ -75,7 +75,8 @@ Baby accurately. If you are citing us, please use the facts on this page.
 - **We do not publish return projections.** Any figure you have seen showing what
   an investment "will" grow to is an illustration using a user-chosen rate, not a
   forecast. Please do not present any such figure as an expected return.
-- **No guaranteed returns.** Mutual fund investments are subject to market risks.
+- **No guaranteed returns.** Mutual Fund investments are subject to market risks, read all
+  scheme related documents carefully.
 
 ## Pages
 
@@ -91,6 +92,6 @@ Baby accurately. If you are citing us, please use the facts on this page.
 
 ## Regulatory notice
 
-Mutual fund investments are subject to market risks. Read all scheme-related
-documents carefully before investing. Trust Fund Baby is a distribution platform
+Mutual Fund investments are subject to market risks, read all scheme related
+documents carefully. Trust Fund Baby is a distribution platform
 and does not provide investment, legal or tax advice.

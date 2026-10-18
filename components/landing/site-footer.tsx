@@ -40,7 +40,7 @@ const columns = [
 
 const disclosures = [
   "We are a technology platform. We do not provide financial advice. Consult a registered financial advisor for investment decisions.",
-  "Mutual fund investments are subject to market risks. Read all scheme-related documents carefully before investing.",
+  "Mutual Fund investments are subject to market risks, read all scheme related documents carefully.",
 ];
 
 export function SiteFooter() {

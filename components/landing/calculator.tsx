@@ -200,8 +200,8 @@ export function Calculator() {
         </p>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           <strong className="font-medium text-foreground">
-            Mutual fund investments are subject to market risks. Read all
-            scheme-related documents carefully before investing.
+            Mutual Fund investments are subject to market risks, read all scheme
+            related documents carefully.
           </strong>{" "}
           Past performance does not indicate future results. Comparisons with
           fixed-rate instruments such as PPF use published rates for illustration

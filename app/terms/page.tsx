@@ -97,8 +97,8 @@ export default function TermsPage() {
       <LegalSection heading="Mutual fund risk">
         <p>
           <strong>
-            Mutual fund investments are subject to market risks. Read all
-            scheme-related documents carefully before investing.
+            Mutual Fund investments are subject to market risks, read all scheme
+            related documents carefully.
           </strong>{" "}
           The value of your investment can go down as well as up, and you may get
           back less than you put in. Past performance is not indicative of future
@@ -267,8 +267,8 @@ export default function TermsPage() {
           Nagar, Malad East, Mumbai 400097.
         </p>
         <p>
-          Mutual fund investments are subject to market risks. Read all
-          scheme-related documents carefully. ARN-368678.
+          Mutual Fund investments are subject to market risks, read all scheme
+          related documents carefully. ARN-368678.
         </p>
       </LegalSection>
     </LegalShell>
