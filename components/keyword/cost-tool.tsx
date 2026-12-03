@@ -140,10 +140,10 @@ export function CostTool() {
             display={`${rate}%`}
             value={rate}
             min={7}
-            max={15}
+            max={13}
             step={0.5}
             minLabel="7%"
-            maxLabel="15%"
+            maxLabel="13%"
             onChange={setRate}
           />
         </CardContent>
@@ -183,6 +183,11 @@ export function CostTool() {
             <div className="h-full rounded-full bg-growth-green transition-all duration-500" style={{ width: `${r.share}%` }} />
           </div>
           <Illustrative rate={rate} />
+          <Small className="leading-snug">
+            AMFI permits a calculator like this one to let you choose the rate across a range of
+            2% to 13% a year, and no higher (Best Practices Guidelines Circular No. 109 /
+            2023-24, clause 9). The rate you pick is your own assumption, not our forecast.
+          </Small>
         </CardContent>
       </Card>
     </div>

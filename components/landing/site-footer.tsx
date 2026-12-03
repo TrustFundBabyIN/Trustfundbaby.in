@@ -22,6 +22,7 @@ const columns = [
       { label: "Seed SIP calculator", href: "/seed/" },
       { label: "Harvest lump-sum calculator", href: "/harvest/" },
       { label: "Cost of your child's goals", href: "/cost/" },
+      { label: "SIP calculator", href: "/sip-calculator/" },
       { label: "Shagun calculator", href: "/shagun/" },
       { label: "How a Deed works", href: "/deed/" },
       { label: "Whose-name audit", href: "/audit/" },

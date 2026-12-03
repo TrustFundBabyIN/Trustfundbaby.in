@@ -107,10 +107,10 @@ export function Calculator() {
             label="Expected returns (%)"
             value={rate}
             min={7}
-            max={15}
+            max={13}
             step={0.5}
             minLabel="7%"
-            maxLabel="15%"
+            maxLabel="13%"
             onChange={setRate}
           />
           <p className="text-sm text-muted-foreground">
@@ -197,6 +197,15 @@ export function Calculator() {
           the rate <em>you</em> choose, and actual returns from any mutual fund
           scheme will differ — they may be lower, and you may get back less than
           you invested.
+        </p>
+        <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+          AMFI permits a calculator like this one to let you choose the rate across
+          a range of 2% to 13% a year, and no higher (Best Practices Guidelines
+          Circular No. 109 / 2023-24, clause 9). The upper end of that range is the
+          mean of ten-year rolling returns between 1 June 2013 and 30 May 2023
+          (Nifty 50 12.93%, Sensex 12.64%, 10-year G-Sec 7.20%). The rate you pick
+          is your own assumption, not our forecast, and it is not tied to any
+          scheme.
         </p>
         <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
           <strong className="font-medium text-foreground">

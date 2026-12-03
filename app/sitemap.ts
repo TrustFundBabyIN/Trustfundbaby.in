@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/harvest/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/deed/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/cost/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE}/sip-calculator/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/shagun/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/audit/`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/blog/`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
