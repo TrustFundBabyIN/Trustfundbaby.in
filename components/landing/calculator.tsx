@@ -74,7 +74,7 @@ export function Calculator() {
   }, [monthly, years, rate]);
 
   return (
-    <Section>
+    <Section id="calculator">
       <SectionHeader
         eyebrow="Interactive calculator"
         title="See what you put in, and an illustration of what it could become"

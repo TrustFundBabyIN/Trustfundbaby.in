@@ -89,10 +89,10 @@ export function HarvestTool() {
             display={`${rate}%`}
             value={rate}
             min={7}
-            max={15}
+            max={13}
             step={0.5}
             minLabel="7%"
-            maxLabel="15%"
+            maxLabel="13%"
             onChange={setRate}
           />
         </CardContent>

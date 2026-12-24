@@ -9,11 +9,11 @@ const columns = [
   {
     title: "Quick links",
     links: [
-      { label: "How it works", href: "#how-it-works" },
-      { label: "Pricing", href: "#pricing" },
-      { label: "Education", href: "#education" },
+      { label: "How it works", href: "/#how-it-works" },
+      { label: "Pricing", href: "/#pricing" },
+      { label: "Education", href: "/#education" },
       { label: "About us", href: "/about" },
-      { label: "FAQ", href: "#faq" },
+      { label: "FAQ", href: "/#faq" },
     ],
   },
   {
